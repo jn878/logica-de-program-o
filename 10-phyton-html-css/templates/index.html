@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Inicial</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>class="body-index"
+    <h1>Projeto Senai</h1>
+    <div class="container">
+        <h1>Bem-vindo à Página Inicial</h1>
+        <p>Você está na rota principal (<code>/</code>) da sua aplicação Flask.</p>
+        
+        <!-- Botão de navegação usando a rota do Flask -->
+        <a href="{{ url_for('sobre') }}" class="btn">Ir para a Página Sobre &rarr;</a>
+    </div>
+</body>
+</html>
